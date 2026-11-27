@@ -1374,6 +1374,7 @@
 | TRACKERNETWORK | https://direct.sleepstars.de/geosite/TRACKERNETWORK | https://direct.sleepstars.de/srs-geosite/TRACKERNETWORK.srs |
 | TRAE | https://direct.sleepstars.de/geosite/TRAE | https://direct.sleepstars.de/srs-geosite/TRAE.srs |
 | TRANSLATEWIKI | https://direct.sleepstars.de/geosite/TRANSLATEWIKI | https://direct.sleepstars.de/srs-geosite/TRANSLATEWIKI.srs |
+| TRANSTELECOM | https://direct.sleepstars.de/geosite/TRANSTELECOM | https://direct.sleepstars.de/srs-geosite/TRANSTELECOM.srs |
 | TRELLO | https://direct.sleepstars.de/geosite/TRELLO | https://direct.sleepstars.de/srs-geosite/TRELLO.srs |
 | TRUSTASIA | https://direct.sleepstars.de/geosite/TRUSTASIA | https://direct.sleepstars.de/srs-geosite/TRUSTASIA.srs |
 | TRUSTWALLET | https://direct.sleepstars.de/geosite/TRUSTWALLET | https://direct.sleepstars.de/srs-geosite/TRUSTWALLET.srs |
