@@ -236,6 +236,7 @@
 | CATEGORY-CAS | https://direct.sleepstars.de/geosite/CATEGORY-CAS | https://direct.sleepstars.de/srs-geosite/CATEGORY-CAS.srs |
 | CATEGORY-CDN-!CN | https://direct.sleepstars.de/geosite/CATEGORY-CDN-!CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-CDN-!CN.srs |
 | CATEGORY-CDN-CN | https://direct.sleepstars.de/geosite/CATEGORY-CDN-CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-CDN-CN.srs |
+| CATEGORY-CN-EXPAT | https://direct.sleepstars.de/geosite/CATEGORY-CN-EXPAT | https://direct.sleepstars.de/srs-geosite/CATEGORY-CN-EXPAT.srs |
 | CATEGORY-COLLABORATE-CN | https://direct.sleepstars.de/geosite/CATEGORY-COLLABORATE-CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-COLLABORATE-CN.srs |
 | CATEGORY-COMMUNICATION | https://direct.sleepstars.de/geosite/CATEGORY-COMMUNICATION | https://direct.sleepstars.de/srs-geosite/CATEGORY-COMMUNICATION.srs |
 | CATEGORY-COMPANIES | https://direct.sleepstars.de/geosite/CATEGORY-COMPANIES | https://direct.sleepstars.de/srs-geosite/CATEGORY-COMPANIES.srs |
@@ -1230,6 +1231,7 @@
 | SKY | https://direct.sleepstars.de/geosite/SKY | https://direct.sleepstars.de/srs-geosite/SKY.srs |
 | SKYENG | https://direct.sleepstars.de/geosite/SKYENG | https://direct.sleepstars.de/srs-geosite/SKYENG.srs |
 | SKYPERFECT | https://direct.sleepstars.de/geosite/SKYPERFECT | https://direct.sleepstars.de/srs-geosite/SKYPERFECT.srs |
+| SKYWORTH | https://direct.sleepstars.de/geosite/SKYWORTH | https://direct.sleepstars.de/srs-geosite/SKYWORTH.srs |
 | SLACK | https://direct.sleepstars.de/geosite/SLACK | https://direct.sleepstars.de/srs-geosite/SLACK.srs |
 | SLIDESHARE | https://direct.sleepstars.de/geosite/SLIDESHARE | https://direct.sleepstars.de/srs-geosite/SLIDESHARE.srs |
 | SLING | https://direct.sleepstars.de/geosite/SLING | https://direct.sleepstars.de/srs-geosite/SLING.srs |
