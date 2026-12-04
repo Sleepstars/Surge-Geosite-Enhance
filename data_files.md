@@ -915,6 +915,7 @@
 | MEIZU | https://direct.sleepstars.de/geosite/MEIZU | https://direct.sleepstars.de/srs-geosite/MEIZU.srs |
 | MESSENGER | https://direct.sleepstars.de/geosite/MESSENGER | https://direct.sleepstars.de/srs-geosite/MESSENGER.srs |
 | META | https://direct.sleepstars.de/geosite/META | https://direct.sleepstars.de/srs-geosite/META.srs |
+| META-AI | https://direct.sleepstars.de/geosite/META-AI | https://direct.sleepstars.de/srs-geosite/META-AI.srs |
 | METABRAINZ | https://direct.sleepstars.de/geosite/METABRAINZ | https://direct.sleepstars.de/srs-geosite/METABRAINZ.srs |
 | METACRITIC | https://direct.sleepstars.de/geosite/METACRITIC | https://direct.sleepstars.de/srs-geosite/METACRITIC.srs |
 | METART | https://direct.sleepstars.de/geosite/METART | https://direct.sleepstars.de/srs-geosite/METART.srs |
