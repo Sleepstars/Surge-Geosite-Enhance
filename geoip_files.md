@@ -52,6 +52,7 @@
 | CLOUDFRONT | https://direct.sleepstars.de/geoip/CLOUDFRONT | https://direct.sleepstars.de/srs-geoip/CLOUDFRONT.srs |
 | CM | https://direct.sleepstars.de/geoip/CM | https://direct.sleepstars.de/srs-geoip/CM.srs |
 | CN | https://direct.sleepstars.de/geoip/CN | https://direct.sleepstars.de/srs-geoip/CN.srs |
+| CN-WITHOUT-BGP | https://direct.sleepstars.de/geoip/CN-WITHOUT-BGP | https://direct.sleepstars.de/srs-geoip/CN-WITHOUT-BGP.srs |
 | CO | https://direct.sleepstars.de/geoip/CO | https://direct.sleepstars.de/srs-geoip/CO.srs |
 | CR | https://direct.sleepstars.de/geoip/CR | https://direct.sleepstars.de/srs-geoip/CR.srs |
 | CU | https://direct.sleepstars.de/geoip/CU | https://direct.sleepstars.de/srs-geoip/CU.srs |
