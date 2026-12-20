@@ -640,6 +640,7 @@
 | GOOGLE-TRUST-SERVICES | https://direct.sleepstars.de/geosite/GOOGLE-TRUST-SERVICES | https://direct.sleepstars.de/srs-geosite/GOOGLE-TRUST-SERVICES.srs |
 | GOOGLEFCM | https://direct.sleepstars.de/geosite/GOOGLEFCM | https://direct.sleepstars.de/srs-geosite/GOOGLEFCM.srs |
 | GOPROXY | https://direct.sleepstars.de/geosite/GOPROXY | https://direct.sleepstars.de/srs-geosite/GOPROXY.srs |
+| GOQSYSTEM | https://direct.sleepstars.de/geosite/GOQSYSTEM | https://direct.sleepstars.de/srs-geosite/GOQSYSTEM.srs |
 | GRACG | https://direct.sleepstars.de/geosite/GRACG | https://direct.sleepstars.de/srs-geosite/GRACG.srs |
 | GRAFANALABS | https://direct.sleepstars.de/geosite/GRAFANALABS | https://direct.sleepstars.de/srs-geosite/GRAFANALABS.srs |
 | GRAPHENEOS | https://direct.sleepstars.de/geosite/GRAPHENEOS | https://direct.sleepstars.de/srs-geosite/GRAPHENEOS.srs |
