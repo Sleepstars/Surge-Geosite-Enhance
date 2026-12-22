@@ -956,6 +956,7 @@
 | MOVEFREE | https://direct.sleepstars.de/geosite/MOVEFREE | https://direct.sleepstars.de/srs-geosite/MOVEFREE.srs |
 | MOXING | https://direct.sleepstars.de/geosite/MOXING | https://direct.sleepstars.de/srs-geosite/MOXING.srs |
 | MOZILLA | https://direct.sleepstars.de/geosite/MOZILLA | https://direct.sleepstars.de/srs-geosite/MOZILLA.srs |
+| MRBEAST | https://direct.sleepstars.de/geosite/MRBEAST | https://direct.sleepstars.de/srs-geosite/MRBEAST.srs |
 | MSI | https://direct.sleepstars.de/geosite/MSI | https://direct.sleepstars.de/srs-geosite/MSI.srs |
 | MSN | https://direct.sleepstars.de/geosite/MSN | https://direct.sleepstars.de/srs-geosite/MSN.srs |
 | MTS-RU | https://direct.sleepstars.de/geosite/MTS-RU | https://direct.sleepstars.de/srs-geosite/MTS-RU.srs |
