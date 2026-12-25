@@ -646,6 +646,7 @@
 | GRAPHENEOS | https://direct.sleepstars.de/geosite/GRAPHENEOS | https://direct.sleepstars.de/srs-geosite/GRAPHENEOS.srs |
 | GRAVATAR | https://direct.sleepstars.de/geosite/GRAVATAR | https://direct.sleepstars.de/srs-geosite/GRAVATAR.srs |
 | GREATFIRE | https://direct.sleepstars.de/geosite/GREATFIRE | https://direct.sleepstars.de/srs-geosite/GREATFIRE.srs |
+| GREATFIRE-ANALYZER | https://direct.sleepstars.de/geosite/GREATFIRE-ANALYZER | https://direct.sleepstars.de/srs-geosite/GREATFIRE-ANALYZER.srs |
 | GREE | https://direct.sleepstars.de/geosite/GREE | https://direct.sleepstars.de/srs-geosite/GREE.srs |
 | GROQ | https://direct.sleepstars.de/geosite/GROQ | https://direct.sleepstars.de/srs-geosite/GROQ.srs |
 | GROUP-IB | https://direct.sleepstars.de/geosite/GROUP-IB | https://direct.sleepstars.de/srs-geosite/GROUP-IB.srs |
