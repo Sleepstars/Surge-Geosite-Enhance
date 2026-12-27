@@ -233,6 +233,7 @@
 | CATEGORY-BLOG-CN | https://direct.sleepstars.de/geosite/CATEGORY-BLOG-CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-BLOG-CN.srs |
 | CATEGORY-BOURSE-IR | https://direct.sleepstars.de/geosite/CATEGORY-BOURSE-IR | https://direct.sleepstars.de/srs-geosite/CATEGORY-BOURSE-IR.srs |
 | CATEGORY-BROWSER-!CN | https://direct.sleepstars.de/geosite/CATEGORY-BROWSER-!CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-BROWSER-!CN.srs |
+| CATEGORY-CAPTCHA | https://direct.sleepstars.de/geosite/CATEGORY-CAPTCHA | https://direct.sleepstars.de/srs-geosite/CATEGORY-CAPTCHA.srs |
 | CATEGORY-CAS | https://direct.sleepstars.de/geosite/CATEGORY-CAS | https://direct.sleepstars.de/srs-geosite/CATEGORY-CAS.srs |
 | CATEGORY-CDN-!CN | https://direct.sleepstars.de/geosite/CATEGORY-CDN-!CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-CDN-!CN.srs |
 | CATEGORY-CDN-CN | https://direct.sleepstars.de/geosite/CATEGORY-CDN-CN | https://direct.sleepstars.de/srs-geosite/CATEGORY-CDN-CN.srs |
