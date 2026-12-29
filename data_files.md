@@ -908,6 +908,7 @@
 | MDN | https://direct.sleepstars.de/geosite/MDN | https://direct.sleepstars.de/srs-geosite/MDN.srs |
 | MEADJOHNSON | https://direct.sleepstars.de/geosite/MEADJOHNSON | https://direct.sleepstars.de/srs-geosite/MEADJOHNSON.srs |
 | MEDIACHINESEGROUP | https://direct.sleepstars.de/geosite/MEDIACHINESEGROUP | https://direct.sleepstars.de/srs-geosite/MEDIACHINESEGROUP.srs |
+| MEDIASCOPE-RU | https://direct.sleepstars.de/geosite/MEDIASCOPE-RU | https://direct.sleepstars.de/srs-geosite/MEDIASCOPE-RU.srs |
 | MEDIUM | https://direct.sleepstars.de/geosite/MEDIUM | https://direct.sleepstars.de/srs-geosite/MEDIUM.srs |
 | MEDUZA | https://direct.sleepstars.de/geosite/MEDUZA | https://direct.sleepstars.de/srs-geosite/MEDUZA.srs |
 | MEGA | https://direct.sleepstars.de/geosite/MEGA | https://direct.sleepstars.de/srs-geosite/MEGA.srs |
@@ -1422,6 +1423,7 @@
 | UPAI | https://direct.sleepstars.de/geosite/UPAI | https://direct.sleepstars.de/srs-geosite/UPAI.srs |
 | USERSDRIVE | https://direct.sleepstars.de/geosite/USERSDRIVE | https://direct.sleepstars.de/srs-geosite/USERSDRIVE.srs |
 | UU-CHAT | https://direct.sleepstars.de/geosite/UU-CHAT | https://direct.sleepstars.de/srs-geosite/UU-CHAT.srs |
+| V2EX | https://direct.sleepstars.de/geosite/V2EX | https://direct.sleepstars.de/srs-geosite/V2EX.srs |
 | V2RAY | https://direct.sleepstars.de/geosite/V2RAY | https://direct.sleepstars.de/srs-geosite/V2RAY.srs |
 | V8 | https://direct.sleepstars.de/geosite/V8 | https://direct.sleepstars.de/srs-geosite/V8.srs |
 | VANCL | https://direct.sleepstars.de/geosite/VANCL | https://direct.sleepstars.de/srs-geosite/VANCL.srs |
@@ -1527,6 +1529,7 @@
 | XUEQIU | https://direct.sleepstars.de/geosite/XUEQIU | https://direct.sleepstars.de/srs-geosite/XUEQIU.srs |
 | XUNLEI | https://direct.sleepstars.de/geosite/XUNLEI | https://direct.sleepstars.de/srs-geosite/XUNLEI.srs |
 | XVIDEOS | https://direct.sleepstars.de/geosite/XVIDEOS | https://direct.sleepstars.de/srs-geosite/XVIDEOS.srs |
+| YADRO | https://direct.sleepstars.de/geosite/YADRO | https://direct.sleepstars.de/srs-geosite/YADRO.srs |
 | YAHOO | https://direct.sleepstars.de/geosite/YAHOO | https://direct.sleepstars.de/srs-geosite/YAHOO.srs |
 | YANDEX | https://direct.sleepstars.de/geosite/YANDEX | https://direct.sleepstars.de/srs-geosite/YANDEX.srs |
 | YCOMBINATOR | https://direct.sleepstars.de/geosite/YCOMBINATOR | https://direct.sleepstars.de/srs-geosite/YCOMBINATOR.srs |
