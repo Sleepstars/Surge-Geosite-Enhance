@@ -1172,6 +1172,7 @@
 | RFERL | https://direct.sleepstars.de/geosite/RFERL | https://direct.sleepstars.de/srs-geosite/RFERL.srs |
 | RIOT | https://direct.sleepstars.de/geosite/RIOT | https://direct.sleepstars.de/srs-geosite/RIOT.srs |
 | ROBLOX | https://direct.sleepstars.de/geosite/ROBLOX | https://direct.sleepstars.de/srs-geosite/ROBLOX.srs |
+| ROBOROCK | https://direct.sleepstars.de/geosite/ROBOROCK | https://direct.sleepstars.de/srs-geosite/ROBOROCK.srs |
 | ROCKSTAR | https://direct.sleepstars.de/geosite/ROCKSTAR | https://direct.sleepstars.de/srs-geosite/ROCKSTAR.srs |
 | ROKU | https://direct.sleepstars.de/geosite/ROKU | https://direct.sleepstars.de/srs-geosite/ROKU.srs |
 | ROSSIYASEGODNYA | https://direct.sleepstars.de/geosite/ROSSIYASEGODNYA | https://direct.sleepstars.de/srs-geosite/ROSSIYASEGODNYA.srs |
@@ -1300,6 +1301,7 @@
 | SUISHOUJI | https://direct.sleepstars.de/geosite/SUISHOUJI | https://direct.sleepstars.de/srs-geosite/SUISHOUJI.srs |
 | SUMKOO | https://direct.sleepstars.de/geosite/SUMKOO | https://direct.sleepstars.de/srs-geosite/SUMKOO.srs |
 | SUNING | https://direct.sleepstars.de/geosite/SUNING | https://direct.sleepstars.de/srs-geosite/SUNING.srs |
+| SUNO | https://direct.sleepstars.de/geosite/SUNO | https://direct.sleepstars.de/srs-geosite/SUNO.srs |
 | SUPERCELL | https://direct.sleepstars.de/geosite/SUPERCELL | https://direct.sleepstars.de/srs-geosite/SUPERCELL.srs |
 | SUPERSONIC | https://direct.sleepstars.de/geosite/SUPERSONIC | https://direct.sleepstars.de/srs-geosite/SUPERSONIC.srs |
 | SURFLITE | https://direct.sleepstars.de/geosite/SURFLITE | https://direct.sleepstars.de/srs-geosite/SURFLITE.srs |
