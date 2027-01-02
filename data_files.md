@@ -810,6 +810,7 @@
 | KICK | https://direct.sleepstars.de/geosite/KICK | https://direct.sleepstars.de/srs-geosite/KICK.srs |
 | KINDLE | https://direct.sleepstars.de/geosite/KINDLE | https://direct.sleepstars.de/srs-geosite/KINDLE.srs |
 | KINDLE4RSS | https://direct.sleepstars.de/geosite/KINDLE4RSS | https://direct.sleepstars.de/srs-geosite/KINDLE4RSS.srs |
+| KINGDEE | https://direct.sleepstars.de/geosite/KINGDEE | https://direct.sleepstars.de/srs-geosite/KINGDEE.srs |
 | KINGKONGLIVE | https://direct.sleepstars.de/geosite/KINGKONGLIVE | https://direct.sleepstars.de/srs-geosite/KINGKONGLIVE.srs |
 | KINGSOFT | https://direct.sleepstars.de/geosite/KINGSOFT | https://direct.sleepstars.de/srs-geosite/KINGSOFT.srs |
 | KINOPOISK | https://direct.sleepstars.de/geosite/KINOPOISK | https://direct.sleepstars.de/srs-geosite/KINOPOISK.srs |
@@ -998,6 +999,7 @@
 | NEXO | https://direct.sleepstars.de/geosite/NEXO | https://direct.sleepstars.de/srs-geosite/NEXO.srs |
 | NEXON | https://direct.sleepstars.de/geosite/NEXON | https://direct.sleepstars.de/srs-geosite/NEXON.srs |
 | NEXUSMODS | https://direct.sleepstars.de/geosite/NEXUSMODS | https://direct.sleepstars.de/srs-geosite/NEXUSMODS.srs |
+| NFNEWS | https://direct.sleepstars.de/geosite/NFNEWS | https://direct.sleepstars.de/srs-geosite/NFNEWS.srs |
 | NGA | https://direct.sleepstars.de/geosite/NGA | https://direct.sleepstars.de/srs-geosite/NGA.srs |
 | NGINX | https://direct.sleepstars.de/geosite/NGINX | https://direct.sleepstars.de/srs-geosite/NGINX.srs |
 | NGROK | https://direct.sleepstars.de/geosite/NGROK | https://direct.sleepstars.de/srs-geosite/NGROK.srs |
@@ -1525,6 +1527,7 @@
 | XIMALAYA | https://direct.sleepstars.de/geosite/XIMALAYA | https://direct.sleepstars.de/srs-geosite/XIMALAYA.srs |
 | XINGKONGWUXIANMEDIA | https://direct.sleepstars.de/geosite/XINGKONGWUXIANMEDIA | https://direct.sleepstars.de/srs-geosite/XINGKONGWUXIANMEDIA.srs |
 | XINGRZ | https://direct.sleepstars.de/geosite/XINGRZ | https://direct.sleepstars.de/srs-geosite/XINGRZ.srs |
+| XINHUA | https://direct.sleepstars.de/geosite/XINHUA | https://direct.sleepstars.de/srs-geosite/XINHUA.srs |
 | XNXX | https://direct.sleepstars.de/geosite/XNXX | https://direct.sleepstars.de/srs-geosite/XNXX.srs |
 | XTOM | https://direct.sleepstars.de/geosite/XTOM | https://direct.sleepstars.de/srs-geosite/XTOM.srs |
 | XUEERSI | https://direct.sleepstars.de/geosite/XUEERSI | https://direct.sleepstars.de/srs-geosite/XUEERSI.srs |
